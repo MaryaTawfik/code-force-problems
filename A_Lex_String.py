@@ -1,0 +1,57 @@
+# for _ in range(int(input())):
+#     n,m,k=map(int,input().split())
+#     a = sorted(list(input().strip()), reverse=True)
+#     b = sorted(list(input().strip()), reverse=True)
+#     c=[]
+#     count_a=0
+#     count_b=0
+#     while a and b:
+#         if (a[-1]<b[-1] and count_a<k ) or count_b==k:
+#             c.append(a.pop())
+#             count_a+=1
+#             count_b=0
+#         else:
+#             c.append(b.pop())
+#             count_b+=1
+#             count_a=0
+#     print("".join(c))
+
+
+
+for _ in range(int(input())):
+    n,m,k=map(int,input().split())
+    a=sorted(list(input()),reverse=True)
+    b=sorted(list(input()),reverse=True)
+    count_a=0
+    count_b=0
+    c=[]
+    while a and b:
+        if( a[-1]<b[-1] and count_a <k) or count_b==k:
+            c.append(a.pop())
+            count_a+=1
+            count_b=0
+        else:
+            c.append(b.pop())
+            count_b+=1
+            count_a=0
+    print("".join(c))
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+# k=3
+
+# a= 2
+# b=ededede 0
+# c=aaabbcc
+
